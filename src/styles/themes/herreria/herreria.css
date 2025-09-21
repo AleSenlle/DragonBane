@@ -1,0 +1,61 @@
+/* Variables específicas de herrería */
+:root {
+  --herreria-primary: #3a3a3a;
+  --herreria-secondary: #8b4513;
+  --herreria-accent: #d4af37;
+  --herreria-metal: linear-gradient(135deg, #3a3a3a 0%, #2a2a2a 100%);
+  --herreria-border: 3px solid #8b4513;
+}
+
+/* Fuentes y base temática */
+.herreria-theme {
+  font-family: 'Iceberg', cursive;
+  color: #d4af37;
+}
+
+/* Botones de herrería */
+.herreria-theme .subcategory-btn {
+  background: linear-gradient(135deg, #8b4513 0%, #6b3100 100%);
+  border: 2px solid #d4af37;
+  color: #ffd700;
+  font-family: 'Iceberg', cursive;
+}
+
+.herreria-theme .subcategory-btn:hover {
+  background: linear-gradient(135deg, #a15e2a 0%, #8b4513 100%);
+  color: #fff;
+  border-color: #fff;
+}
+
+.herreria-theme .subcategory-btn.active {
+  background: #d4af37;
+  color: #3a3a3a;
+  border-color: #3a3a3a;
+  box-shadow: 0 0 10px #d4af37;
+}
+
+/* Estilos para los botones dentro de las tarjetas de herrería */
+.herreria-theme .anvil-card .cantidad-control button {
+  background: var(--herreria-secondary);
+  color: var(--herreria-accent);
+  border: 1px solid var(--herreria-accent);
+}
+
+.herreria-theme .anvil-card .cantidad-control button:hover {
+  background: var(--herreria-accent);
+  color: var(--herreria-primary);
+}
+
+.herreria-theme .anvil-card .agregar-carreta {
+  background: var(--herreria-primary);
+  color: var(--herreria-accent);
+  border: 2px solid var(--herreria-accent);
+  font-family: 'Iceberg', cursive;
+  font-size: 1rem;
+}
+
+.herreria-theme .anvil-card .agregar-carreta:hover {
+  background: var(--herreria-accent);
+  color: var(--herreria-primary);
+  box-shadow: 0 0 8px var(--herreria-accent);
+}

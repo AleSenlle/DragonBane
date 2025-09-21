@@ -1,0 +1,17 @@
+/* src/pages/Alquimista/Alquimista.css */
+
+/* Para móviles */
+@media (max-width: 768px) {
+  .tienda-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .carreta-lateral {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin-top: 2rem;
+    max-height: none;
+  }
+}

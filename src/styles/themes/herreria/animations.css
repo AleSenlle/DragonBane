@@ -1,0 +1,25 @@
+/* Animación de golpe de martillo */
+@keyframes hammerStrike {
+  0% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(0.95) rotate(-3deg) translateY(2px); }
+  50% { transform: scale(0.9) rotate(3deg) translateY(4px); }
+  75% { transform: scale(0.95) rotate(-1deg) translateY(2px); }
+  100% { transform: scale(1) rotate(0deg) translateY(0px); }
+}
+
+/* Efecto de chispas para yunque */
+@keyframes anvilSparks {
+  0% { 
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+    box-shadow: 0 0 10px 2px #ffaa00;
+  }
+  100% { 
+    opacity: 0;
+    transform: translate(var(--spark-x), var(--spark-y)) scale(0.2);
+  }
+}
+
+.anvil-card:hover {
+  animation: hammerStrike 0.4s ease-in-out;
+}

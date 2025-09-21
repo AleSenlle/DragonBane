@@ -1,0 +1,47 @@
+/* Forma de yunque con SVG mask */
+.herreria-theme .anvil-card {
+  position: relative;
+
+  /* Sobrescribimos los estilos base de .product-card para el tema de herrería */
+  background: var(--herreria-metal);
+  border: none; /* La máscara crea el borde visualmente */
+  border-radius: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  color: var(--herreria-accent);
+
+  /* Usamos una máscara SVG para una forma más precisa y robusta */
+  mask-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3cpath d='M0 25 L15 5 L30 0 L50 10 L70 0 L85 5 L100 25 L100 85 L85 100 L15 100 L0 85Z' fill='%23000'/%3e%3c/svg%3e");
+  mask-size: 100% 100%; /* La máscara cubre todo el elemento */
+  mask-repeat: no-repeat;
+  mask-position: center;
+  
+  /* Propiedad alternativa para compatibilidad con WebKit (Safari, Chrome antiguos) */
+  -webkit-mask-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3cpath d='M0 25 L15 5 L30 0 L50 10 L70 0 L85 5 L100 25 L100 85 L85 100 L15 100 L0 85Z' fill='%23000'/%3e%3c/svg%3e");
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+
+  /* Ajustamos el padding para que el contenido se vea bien dentro de la máscara */
+  padding: 2.5rem 1.8rem;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* También necesitamos que los elementos de texto dentro de la tarjeta tengan el color correcto */
+.herreria-theme .anvil-card .product-name {
+  color: #fff;
+}
+
+.herreria-theme .anvil-card .product-price {
+  color: var(--herreria-accent);
+}
+
+.herreria-theme .anvil-card .product-description,
+.herreria-theme .anvil-card .product-nota {
+  color: #ccc; /* Un color más tenue para la descripción */
+  opacity: 0.9;
+}

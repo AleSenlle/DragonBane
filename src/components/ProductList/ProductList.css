@@ -1,0 +1,108 @@
+/* ProductList.css */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-left: 4px solid #3498db;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.product-name {
+  margin: 0 0 0.5rem 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.product-price {
+  margin: 0;
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.product-description {
+  margin: 0.5rem 0 0 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Agregado para la Carreta */
+.product-nota {
+  margin: 0.25rem 0 0 0;
+  color: #e67e22;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.product-actions {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cantidad-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.cantidad-control button {
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.cantidad-control input {
+  width: 50px;
+  text-align: center;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.agregar-carreta {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.agregar-carreta:hover {
+  background: #3498db;
+}
+
+/* Esto oculta las flechitas de mayor-menor en el recuadro que indica la cantidad de los articulos */
+.cantidad-control input::-webkit-outer-spin-button,
+.cantidad-control input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.cantidad-control input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}

@@ -1,0 +1,88 @@
+/* src/pages/Herreria/Herreria.css */
+.tienda-container {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+}
+
+.tienda-content {
+  grid-column: 1;
+}
+
+.tienda-content h2 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.tienda-content > p {
+  color: #7f8c8d;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.subcategory-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.subcategory-btn {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #3498db;
+  background: white;
+  color: #3498db;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.subcategory-btn:hover {
+  background: #3498db;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.subcategory-btn.active {
+  background: #2c3e50;
+  color: white;
+  border-color: #2c3e50;
+}
+
+.active-subcategory-title {
+  color: #2c3e50;
+  margin: 2rem 0 1rem 0;
+  font-size: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 0.5rem;
+}
+
+/* Para móviles */
+@media (max-width: 768px) {
+  .tienda-container {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+  
+  .carreta-lateral {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin-top: 2rem;
+    max-height: none;
+    order: 2;
+  }
+  
+  .tienda-content {
+    order: 1;
+  }
+}
